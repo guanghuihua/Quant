@@ -1,0 +1,9 @@
+annualized_returns,max_drawdown,sharpe,volatility,WINDOW,TOP_Q,MAX_HOLDINGS,TAG
+,,,,10,0.05,30,W10_Q05_H30
+,,,,10,0.05,50,W10_Q05_H50
+,,,,10,0.1,30,W10_Q10_H30
+,,,,10,0.1,50,W10_Q10_H50
+,,,,20,0.05,30,W20_Q05_H30
+,,,,20,0.05,50,W20_Q05_H50
+,,,,20,0.1,30,W20_Q10_H30
+,,,,20,0.1,50,W20_Q10_H50
